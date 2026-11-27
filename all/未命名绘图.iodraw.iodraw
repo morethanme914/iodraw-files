@@ -164,11 +164,12 @@
             <mxPoint x="904" y="327" as="sourcePoint" />
             <mxPoint x="953" y="350" as="targetPoint" />
             <Array as="points">
-              <mxPoint x="943" y="507" />
-              <mxPoint x="926" y="507" />
-              <mxPoint x="926" y="423" />
+              <mxPoint x="943" y="423" />
             </Array>
           </mxGeometry>
+        </mxCell>
+        <mxCell id="E9PEyB8XjwnO2dJjVVen-2" value="&lt;p style=&quot;margin-top: 0pt; margin-bottom: 0pt; margin-left: 0in; direction: ltr; unicode-bidi: embed; word-break: normal; font-size: 18px;&quot;&gt;&lt;font face=&quot;等线&quot;&gt;SPDT&lt;/font&gt;&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=2;fontSize=18;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="928" y="350.5" width="50" height="67" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
