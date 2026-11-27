@@ -28,8 +28,10 @@
         <mxCell id="iGBvURgHcrvmc4EDzU9c-3" value="&lt;p style=&quot;margin-top: 0pt; margin-bottom: 0pt; margin-left: 0in; direction: ltr; unicode-bidi: embed; word-break: normal; font-size: 18px;&quot;&gt;&lt;font style=&quot;font-size: 18px;&quot; face=&quot;等线&quot;&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;Gain Block&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=2;fontSize=18;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="1" vertex="1">
           <mxGeometry x="280" y="230" width="100" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="EaPjFz_4GInW0U7tlCrk-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="iGBvURgHcrvmc4EDzU9c-7" target="E9PEyB8XjwnO2dJjVVen-2" edge="1">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="EaPjFz_4GInW0U7tlCrk-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="iGBvURgHcrvmc4EDzU9c-7" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790" y="337" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="iGBvURgHcrvmc4EDzU9c-7" value="&lt;p style=&quot;margin-top: 0pt; margin-bottom: 0pt; margin-left: 0in; direction: ltr; unicode-bidi: embed; word-break: normal; font-size: 18px;&quot;&gt;&lt;span style=&quot;font-size: 18px; font-family: 等线;&quot;&gt;BP&lt;/span&gt;&lt;span style=&quot;font-size: 18px; font-family: 等线;&quot;&gt;-Filter&lt;/span&gt;&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=2;fontSize=18;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="1" vertex="1">
           <mxGeometry x="614" y="230" width="80" height="60" as="geometry" />
@@ -167,9 +169,6 @@
               <mxPoint x="943" y="423" />
             </Array>
           </mxGeometry>
-        </mxCell>
-        <mxCell id="E9PEyB8XjwnO2dJjVVen-2" value="&lt;p style=&quot;margin-top: 0pt; margin-bottom: 0pt; margin-left: 0in; direction: ltr; unicode-bidi: embed; word-break: normal; font-size: 18px;&quot;&gt;&lt;font face=&quot;等线&quot;&gt;SPDT&lt;/font&gt;&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;spacing=2;fontSize=18;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
-          <mxGeometry x="765" y="337" width="50" height="67" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
